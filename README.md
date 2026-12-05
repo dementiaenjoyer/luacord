@@ -3,6 +3,7 @@ a utility which allows you to write themes and user scripts for discord's electr
 
 # instructions
 install julia (https://julialang.org/)
+install the "JuliaC" package
 
 run build.jl by cding the dir & doing "julia build.jl"
 
