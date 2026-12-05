@@ -17,6 +17,8 @@ note: this file will be approximately 200-300MB big because it's not just the pr
 if you want luacord to automatically launch with discord, find where your shortcut is located
 right click -> properties -> change the "Target" field into the path to the luacord executable.
 
+(or make a new shortcut for luacord.)
+
 # examples
 there is currently one example located inside of the "plugins" folder showcasing a simple notification.
 
